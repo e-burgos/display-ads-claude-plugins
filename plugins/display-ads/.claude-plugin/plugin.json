@@ -1,8 +1,8 @@
 {
   "name": "display-ads",
   "displayName": "Display Ads",
-  "version": "1.0.1",
-  "description": "Conecta Claude con Display Ads, la plataforma de cartelería digital: armá campañas, subí medios, escribí textos con IA, poné en marcha equipos y cuidá la flota. Lo que cambia datos lo confirmás vos.",
+  "version": "1.0.2",
+  "description": "Conecta Claude con Display Ads, la plataforma de cartelería digital: armá campañas, subí medios, poné en marcha equipos y cuidá la flota. Los textos con IA los escribe el modelo que configura tu organización (Gemini de Google por defecto). Lo que cambia datos lo confirmás vos.",
   "author": {
     "name": "Display Ads",
     "email": "info@displayads.com.ar",
@@ -16,5 +16,10 @@
   "supportUrl": "https://displayads.com.ar/support",
   "privacyPolicyUrl": "https://displayads.com.ar/privacy",
   "termsOfServiceUrl": "https://displayads.com.ar/terms",
-  "keywords": ["mcp", "carteleria", "digital-signage", "display-ads"]
+  "keywords": [
+    "mcp",
+    "carteleria",
+    "digital-signage",
+    "display-ads"
+  ]
 }

@@ -35,6 +35,10 @@ Además de leer los datos de la organización, el servidor MCP tiene herramienta
 - **Cambian accesos:** invitan, suspenden, reactivan o quitan personas y cambian sus roles.
 - **Gastan IA de la organización:** textos (copys, planes de campaña e ideas de temporada), siempre con el monto o los tokens a la vista y dentro del tope mensual. No generan imágenes, videos ni audio: las piezas con IA se hacen en la webapp.
 
+## Quién escribe los textos con IA
+
+Los textos que piden `generate_ad_copy`, `generate_campaign_plan`, `generate_suggestions` y `suggest_seasonal_content` no los escribe Claude: Display Ads le pasa el pedido a otro modelo de IA, el que la organización tiene configurado en su cuenta, y Claude te muestra esa respuesta. Por defecto es **Gemini, de Google**; si el administrador de la organización eligió otro proveedor en la configuración de IA, es un modelo de **OpenAI** o uno servido por **OpenRouter**. El pedido sale de los servidores de Display Ads hacia ese proveedor y el costo se descuenta del tope de IA de la organización. Podés ver qué modelo está activo pidiéndole a Claude la configuración de IA (`get_ai_config`).
+
 Ninguna de esas acciones se aplica sola: cada una se confirma en el chat antes de aplicarse, borrar pide una segunda confirmación y todo queda en el historial de la organización.
 
 **Dinero:** el conector no transfiere fondos ni hace pagos. Lo único que consume es IA de la propia organización, que se descuenta de su tope mensual y se confirma antes de gastar.
