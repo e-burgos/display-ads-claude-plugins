@@ -57,8 +57,10 @@ Si tu cuenta pertenece a más de una organización, al autorizar tildás en cuá
 
 En la webapp, Perfil › Conexiones de IA, revocá la conexión. Cada acción queda en el historial de la organización.
 
-## Soporte
+## Documentación y soporte
 
-https://displayads.com.ar/support · info@displayads.com.ar
+Guía completa: https://docs.displayads.com.ar/webapp/conectar-display-ads-con-claude
+
+Soporte: https://displayads.com.ar/support · info@displayads.com.ar
 
 Licencia MIT.

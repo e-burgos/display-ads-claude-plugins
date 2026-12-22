@@ -1,7 +1,7 @@
 {
   "name": "display-ads",
   "displayName": "Display Ads",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Conecta Claude con Display Ads, la plataforma de cartelería digital: armá campañas, subí medios, escribí textos con IA, poné en marcha equipos y cuidá la flota. Lo que cambia datos lo confirmás vos.",
   "author": {
     "name": "Display Ads",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/e-burgos/display-ads-claude-plugins",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://displayads.com.ar/support",
+  "documentationUrl": "https://docs.displayads.com.ar/webapp/conectar-display-ads-con-claude",
   "supportUrl": "https://displayads.com.ar/support",
   "privacyPolicyUrl": "https://displayads.com.ar/privacy",
   "termsOfServiceUrl": "https://displayads.com.ar/terms",
