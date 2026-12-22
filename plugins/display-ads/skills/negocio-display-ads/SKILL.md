@@ -1,13 +1,13 @@
 ---
 name: negocio-display-ads
-description: 'Explica qué es Display Ads (cartelería digital) y orienta a la tarea correcta: campañas, medios, piezas con IA, equipos, flota y usuarios. Usala cuando pregunten qué se puede hacer, cómo está su negocio o por dónde empezar.'
+description: 'Explica qué es Display Ads (cartelería digital) y orienta a la tarea correcta: campañas, medios, equipos, flota y usuarios. Usala cuando pregunten qué se puede hacer, cómo está su negocio o por dónde empezar.'
 ---
 
 # El negocio de Display Ads
 
 ## Para qué
 
-Orientar a quien recién empieza o no sabe qué pedir. Display Ads es una plataforma de cartelería digital: la organización tiene sucursales con pantallas, una biblioteca de medios (imágenes y videos), campañas que dicen qué se muestra, dónde y cuándo, plantillas y un asistente de IA para generar piezas. Para precios y condiciones, remitila al cotizador de displayads.com.ar: esta skill no habla de montos.
+Orientar a quien recién empieza o no sabe qué pedir. Display Ads es una plataforma de cartelería digital: la organización tiene sucursales con pantallas, una biblioteca de medios (imágenes y videos), campañas que dicen qué se muestra, dónde y cuándo, plantillas y un asistente de IA. Las imágenes y los videos con IA se generan en la webapp, no desde Claude. Para precios y condiciones, remitila al cotizador de displayads.com.ar: esta skill no habla de montos.
 
 ## Leer antes de escribir
 
@@ -24,7 +24,7 @@ Esta skill no escribe nada: sólo orienta. Para actuar, pasá a la skill que cor
 - Armar o publicar una campaña: `armar-campana`.
 - Ver qué se muestra y detectar conflictos u horarios vacíos: `revisar-programacion`.
 - Subir archivos y ordenar las piezas: `subir-y-ordenar-medios`.
-- Crear imágenes y videos con IA: `piezas-para-sucursales`.
+- Crear imágenes o videos con IA: se hace en la webapp, en el asistente de IA; después se suman a una campaña con `armar-campana`.
 - Instalar o configurar un equipo: `poner-en-marcha-un-equipo`.
 - Saber si las pantallas andan y reiniciarlas: `salud-de-la-flota`.
 - Sumar personas y cambiar permisos: `usuarios-y-roles`.

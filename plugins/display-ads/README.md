@@ -18,7 +18,6 @@ O desde la terminal, en un solo paso: `claude plugin install display-ads --marke
 - `armar-campana`: crear una campaña con sus medios y equipos.
 - `revisar-programacion`: ver solapamientos, huecos y qué reproduce cada equipo.
 - `subir-y-ordenar-medios`: subir archivos, importarlos desde una URL y ordenarlos en una campaña.
-- `piezas-para-sucursales`: generar piezas con IA para las sucursales, con el monto confirmado antes de gastar.
 - `poner-en-marcha-un-equipo`: sucursales, código de emparejamiento y pantalla de espera.
 - `salud-de-la-flota`: estado de los equipos, registros y acciones remotas.
 - `usuarios-y-roles`: invitar personas y manejar roles.
@@ -34,7 +33,7 @@ Además de leer los datos de la organización, el servidor MCP tiene herramienta
 - **Borran:** campañas, medios, sucursales, grupos, plantillas y roles, y sacan equipos de una sucursal.
 - **Envían mails:** la invitación a una persona nueva.
 - **Cambian accesos:** invitan, suspenden, reactivan o quitan personas y cambian sus roles.
-- **Gastan IA de la organización:** textos, imágenes, videos y piezas, siempre con el monto o los tokens a la vista y dentro del tope mensual.
+- **Gastan IA de la organización:** textos (copys, planes de campaña e ideas de temporada), siempre con el monto o los tokens a la vista y dentro del tope mensual. No generan imágenes, videos ni audio: las piezas con IA se hacen en la webapp.
 
 Ninguna de esas acciones se aplica sola: cada una se confirma en el chat antes de aplicarse, borrar pide una segunda confirmación y todo queda en el historial de la organización.
 
@@ -51,7 +50,7 @@ Si tu cuenta pertenece a más de una organización, al autorizar tildás en cuá
 ## Confirmaciones y costo
 
 - Las acciones que cambian datos se confirman en la tarjeta del chat o, si el cliente no muestra tarjetas, con `confirm_action` (y se descartan con `reject_action`). Las excepciones son preparar una subida, que después completás vos desde el enlace, y marcar avisos como leídos.
-- Todo lo que gasta IA de la organización cuenta para su tope mensual. Antes de generar un texto, una imagen, un video o una pieza, Claude muestra el monto estimado que aparece en la confirmación y espera tu OK; si el modelo no tiene precio verificado, la estimación es en tokens.
+- Todo lo que gasta IA de la organización cuenta para su tope mensual. Antes de generar un texto, Claude muestra el monto estimado que aparece en la confirmación y espera tu OK; si el modelo no tiene precio verificado, la estimación es en tokens.
 - Las herramientas que gastan IA las habilita el equipo de Display Ads en el conector; si están apagadas, Claude lo dice y no insiste.
 
 ## Revocar la conexión
