@@ -46,7 +46,7 @@ Administradores y operadores de la organización con acceso al asistente. El rol
 
 ## Elegir la organización
 
-Si tu cuenta pertenece a más de una organización, Claude usa la que elegiste al autorizar. Para operar en otra, pedile que liste tus organizaciones (`list_my_organizations`) y que use el `organization_id` que corresponda.
+Si tu cuenta pertenece a más de una organización, al autorizar tildás en cuáles entra Claude y elegís la que usa por defecto. Para operar en otra de las tildadas, pedile que liste tus organizaciones (`list_my_organizations`) y que use el `organization_id` que corresponda. Para sumar una que no tildaste, volvé a conectar desde Claude y tildala.
 
 ## Confirmaciones y costo
 
