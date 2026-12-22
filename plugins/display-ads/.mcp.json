@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "display-ads": {
+      "type": "http",
+      "url": "https://api.displayads.com.ar/api/mcp"
+    }
+  }
+}

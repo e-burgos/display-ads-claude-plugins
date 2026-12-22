@@ -1,0 +1,20 @@
+{
+  "name": "display-ads",
+  "displayName": "Display Ads",
+  "version": "1.0.0",
+  "description": "Conecta Claude con Display Ads, la plataforma de cartelería digital: armá campañas, subí medios, generá piezas con IA, poné en marcha equipos y cuidá la flota. Lo que cambia datos lo confirmás vos.",
+  "author": {
+    "name": "Display Ads",
+    "email": "info@displayads.com.ar",
+    "url": "https://displayads.com.ar"
+  },
+  "homepage": "https://displayads.com.ar/support",
+  "repository": "https://github.com/e-burgos/display-ads-claude-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://displayads.com.ar/support",
+  "supportUrl": "https://displayads.com.ar/support",
+  "privacyPolicyUrl": "https://displayads.com.ar/privacy",
+  "termsOfServiceUrl": "https://displayads.com.ar/terms",
+  "keywords": ["mcp", "carteleria", "digital-signage", "display-ads"]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "display-ads",
+  "owner": {
+    "name": "Display Ads",
+    "email": "info@displayads.com.ar",
+    "url": "https://displayads.com.ar"
+  },
+  "metadata": {
+    "description": "Plugin para conectar Claude con Display Ads, la plataforma de cartelería digital.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "display-ads",
+      "displayName": "Display Ads",
+      "source": "./plugins/display-ads",
+      "description": "Conecta Claude con Display Ads y trae las tareas típicas de la cartelería digital: campañas, medios, piezas con IA, equipos y usuarios.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["mcp", "carteleria", "digital-signage", "display-ads"]
+    }
+  ]
+}
