@@ -1,17 +1,10 @@
 # Display Ads para Claude
 
-Conecta Claude con tu organización de Display Ads por MCP remoto (`https://api.displayads.com.ar/api/mcp`) y trae ocho tareas listas para usar.
+Conecta Claude con tu organización de Display Ads por MCP remoto (`https://api.displayads.com.ar/api/mcp`) y trae siete tareas listas para usar.
 
-## Instalación en Claude Code
+## Instalación
 
-Dentro de Claude Code:
-
-```
-/plugin marketplace add e-burgos/display-ads-claude-plugins
-/plugin install display-ads@display-ads
-```
-
-O desde la terminal, en un solo paso: `claude plugin install display-ads --marketplace e-burgos/display-ads-claude-plugins`.
+Se instala desde el directorio de plugins de Claude: buscá «Display Ads» y agregalo. Al usarlo por primera vez, Claude te pide iniciar sesión en Display Ads y autorizar el acceso.
 
 ## Tareas
 
