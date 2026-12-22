@@ -8,7 +8,7 @@
     "email": "info@displayads.com.ar",
     "url": "https://displayads.com.ar"
   },
-  "homepage": "https://displayads.com.ar/support",
+  "homepage": "https://displayads.com.ar",
   "repository": "https://github.com/e-burgos/display-ads-claude-plugins",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
