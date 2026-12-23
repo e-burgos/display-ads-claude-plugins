@@ -28,7 +28,7 @@ Una escritura por vez y en este orden, porque cada paso necesita el id del anter
 
 Cada escritura queda propuesta y no se aplica hasta que la persona la confirma: en la tarjeta de confirmación del chat o, si el cliente no muestra tarjetas, diciéndolo en el chat y llamando `confirm_action` con el `action_id` de la propuesta. Si la rechaza, `reject_action` y no insistas. Las propuestas vencen a los 30 minutos.
 
-Borrar una campaña con `delete_campaign` es de dos pasos y no se puede deshacer. Si la propuesta dice `requires_two_steps`, la primera llamada a `confirm_action` no ejecuta nada: devuelve el resumen y un `confirmation_code`. Mostrá ese resumen, pedí una segunda confirmación explícita y recién ahí volvé a llamar a `confirm_action` con el mismo `action_id` y ese `confirmation_code`.
+Reemplazar todas las piezas con `set_campaign_slots` y borrar una campaña con `delete_campaign` piden dos confirmaciones, y las dos las da la persona en la tarjeta o en el aviso de Claude: avisale que se la va a pedir dos veces. Si Claude no muestra ni la tarjeta ni un aviso de confirmación, la tool responde que esa acción no se puede hacer desde ahí: decile a la persona que la haga en la webapp de Display Ads o en claude.ai. No la intentes con `confirm_action`, que no sirve para estas acciones. Para cargar piezas sin tarjeta usá `add_slot_to_campaign`, una por vez.
 
 ## Cuidado
 

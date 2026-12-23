@@ -29,7 +29,7 @@ Sólo si la persona pide un cambio, nunca por iniciativa propia:
 
 Cada cambio queda propuesto y se aplica cuando la persona lo confirma en la tarjeta del chat o, sin tarjetas, con `confirm_action` después de su aprobación explícita. Si la rechaza, `reject_action` y no insistas.
 
-Sacar una pieza con `remove_slot_from_campaign` es de dos pasos. Si la propuesta dice `requires_two_steps`, la primera llamada a `confirm_action` no ejecuta nada: devuelve el resumen y un `confirmation_code`. Mostrá ese resumen, pedí una segunda confirmación explícita y recién ahí volvé a llamar a `confirm_action` con el mismo `action_id` y ese `confirmation_code`.
+Sacar una pieza con `remove_slot_from_campaign` pide dos confirmaciones, y las dos las da la persona en la tarjeta o en el aviso de Claude. Si Claude no muestra ni la tarjeta ni un aviso de confirmación, la tool responde que esa acción no se puede hacer desde ahí: decile a la persona que la haga en la webapp de Display Ads o en claude.ai. No la intentes con `confirm_action`, que no sirve para estas acciones.
 
 ## Cuidado
 

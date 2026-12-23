@@ -25,7 +25,9 @@ Sólo para administradores:
 - `remove_user` para quitar a la persona de la organización.
 - `create_role`, `update_role` y `delete_role` para los roles personalizados. `update_role` reemplaza la lista completa de permisos.
 
-Todo se confirma antes de aplicarse, en la tarjeta del chat o, sin tarjetas, con `confirm_action` tras la aprobación explícita; `reject_action` si la rechaza. Los cambios destructivos (`remove_user`, `delete_role`) son de dos pasos. Si la propuesta dice `requires_two_steps`, la primera llamada a `confirm_action` no ejecuta nada: devuelve el resumen y un `confirmation_code`. Mostrá ese resumen, pedí una segunda confirmación explícita y recién ahí volvé a llamar a `confirm_action` con el mismo `action_id` y ese `confirmation_code`.
+Todo se confirma antes de aplicarse, en la tarjeta del chat o, sin tarjetas, con `confirm_action` tras la aprobación explícita; `reject_action` si la rechaza.
+
+Quitar a una persona (`remove_user`) y borrar un rol (`delete_role`) piden dos confirmaciones, y las dos las da la persona en la tarjeta o en el aviso de Claude. Si Claude no muestra ni la tarjeta ni un aviso de confirmación, la tool responde que esa acción no se puede hacer desde ahí: decile a la persona que la haga en la webapp de Display Ads o en claude.ai. No la intentes con `confirm_action`, que no sirve para estas acciones.
 
 ## Cuidado
 

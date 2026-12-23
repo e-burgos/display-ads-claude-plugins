@@ -1,7 +1,7 @@
 {
   "name": "display-ads",
   "displayName": "Display Ads",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Conecta Claude con Display Ads, la plataforma de cartelería digital: armá campañas, subí medios, poné en marcha equipos y cuidá la flota. Los textos con IA los escribe el modelo que configura tu organización (Gemini de Google por defecto). Lo que cambia datos lo confirmás vos.",
   "author": {
     "name": "Display Ads",
